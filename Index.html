@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ScaleLift — Helping Businesses Scale with Digital Excellence</title>
+<meta name="description" content="ScaleLift is a premium digital growth partner delivering web development, design, marketing and analytics that scale businesses with confidence." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===================== LOADER ===================== -->
+<div class="loader" id="loader">
+  <div class="loader-mark">
+    <span class="loader-bar"></span>
+    <span class="loader-bar"></span>
+    <span class="loader-bar"></span>
+  </div>
+</div>
+
+<!-- ===================== MOUSE GLOW ===================== -->
+<div class="mouse-glow" id="mouseGlow"></div>
+
+<!-- ===================== NAVIGATION ===================== -->
+<header class="nav-wrap" id="navWrap">
+  <nav class="nav container">
+    <a href="#top" class="logo">Scale<span>Lift</span></a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#top" class="nav-link">Home</a></li>
+      <li><a href="#services" class="nav-link">Services</a></li>
+      <li><a href="#stats" class="nav-link">Stats</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+
+    <a href="#contact" class="btn btn-nav">Get Started</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="top">
+  <div class="hero-bg">
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+    <div class="grid-overlay"></div>
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="floating-shape shape-3"></div>
+  </div>
+
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <div class="badge" data-aos="fade-up">
+        <span class="badge-stars">★★★★★</span>
+        <span>Trusted Digital Growth Partner</span>
+      </div>
+
+      <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+        Scale Your Business with
+        <span class="gradient-text">Powerful Digital Solutions</span>
+      </h1>
+
+      <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+        We grow brands through web development, design, video, marketing,
+        social and analytics — engineered as one system.
+      </p>
+
+      <div class="hero-actions" data-aos="fade-up" data-aos-delay="300">
+        <a href="#contact" class="btn btn-primary ripple">
+          Get Free Consultation
+        </a>
+        <a href="#services" class="btn btn-ghost ripple">
+          Explore Services
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <div class="hero-proof" data-aos="fade-up" data-aos-delay="400">
+        <div class="proof-avatars">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <p><strong>20+</strong> businesses scaled this year</p>
+      </div>
+    </div>
+
+    <div class="hero-visual" data-aos="fade-left" data-aos-delay="200">
+      <div class="visual-card">
+        <div class="visual-card-header">
+          <span class="visual-dot"></span>
+          <span class="visual-label">GROWTH INDEX</span>
+          <span class="visual-value">+247%</span>
+        </div>
+
+        <svg class="growth-chart" viewBox="0 0 400 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="lineGrad" x1="0" y1="0" x2="400" y2="0" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#3B82F6"/>
+              <stop offset="1" stop-color="#7C3AED"/>
+            </linearGradient>
+            <linearGradient id="fillGrad" x1="0" y1="0" x2="0" y2="220" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#3B82F6" stop-opacity="0.35"/>
+              <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+
+          <g class="chart-grid">
+            <line x1="0" y1="40" x2="400" y2="40"/>
+            <line x1="0" y1="90" x2="400" y2="90"/>
+            <line x1="0" y1="140" x2="400" y2="140"/>
+            <line x1="0" y1="190" x2="400" y2="190"/>
+          </g>
+
+          <path class="chart-fill" d="M0,190 C40,185 60,160 90,150 C130,136 150,170 190,150 C230,130 250,90 290,70 C330,50 360,30 400,10 L400,220 L0,220 Z" fill="url(#fillGrad)"/>
+          <path class="chart-line" d="M0,190 C40,185 60,160 90,150 C130,136 150,170 190,150 C230,130 250,90 290,70 C330,50 360,30 400,10" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round"/>
+
+          <circle class="chart-node" cx="90" cy="150" r="4"/>
+          <circle class="chart-node" cx="190" cy="150" r="4"/>
+          <circle class="chart-node" cx="290" cy="70" r="4"/>
+          <circle class="chart-node chart-node-end" cx="400" cy="10" r="6"/>
+        </svg>
+
+        <div class="visual-tags">
+          <span class="tag">Web</span>
+          <span class="tag">Design</span>
+          <span class="tag">Marketing</span>
+          <span class="tag">Analytics</span>
+        </div>
+      </div>
+
+      <div class="float-chip chip-1">
+        <span class="chip-dot"></span> Client satisfaction 98%
+      </div>
+      <div class="float-chip chip-2">
+        Delivered on time <strong>24/7</strong>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue">
+    <span></span>
+  </div>
+</section>
+
+<!-- ===================== SERVICES ===================== -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="eyebrow">What We Do</span>
+      <h2 class="section-title">One partner, every growth lever</h2>
+      <p class="section-sub">Six disciplines, run as a single connected engine.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M3 8.5H21M8 15L6 17L8 19M16 15L18 17L16 19M3 6C3 4.89543 3.89543 4 5 4H19C20.1046 4 21 4.89543 21 6V18C21 19.1046 20.1046 20 19 20H5C3.89543 20 3 19.1046 3 18V6Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Website Development</h3>
+        <p>Fast, conversion-built sites engineered to perform.</p>
+      </div>
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="80">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 3L14.5 9L21 9.5L16 14L17.5 21L12 17.5L6.5 21L8 14L3 9.5L9.5 9L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Graphic Design</h3>
+        <p>Brand systems that look premium at every size.</p>
+      </div>
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="160">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 6C4 4.89543 4.89543 4 6 4H14C15.1046 4 16 4.89543 16 6V18C16 19.1046 15.1046 20 14 20H6C4.89543 20 4 19.1046 4 18V6Z" stroke="currentColor" stroke-width="1.5"/><path d="M16 9.5L20.1459 6.86929C20.7909 6.45877 21.6667 6.90887 21.6667 7.67459V16.3254C21.6667 17.0911 20.7909 17.5412 20.1459 17.1307L16 14.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Video Editing</h3>
+        <p>Scroll-stopping edits built for every platform.</p>
+      </div>
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M3 17L9 11L13 15L21 7M21 7H15M21 7V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Digital Marketing</h3>
+        <p>Paid and organic campaigns tuned for ROI.</p>
+      </div>
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="80">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M5 20C5 16.6863 8.13401 14 12 14C15.866 14 19 16.6863 19 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="19" cy="6" r="2" stroke="currentColor" stroke-width="1.5"/><circle cx="5" cy="6" r="2" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <h3>Social Media Management</h3>
+        <p>Consistent presence that builds real community.</p>
+      </div>
+
+      <div class="service-card" data-aos="fade-up" data-aos-delay="160">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 20V10M10 20V4M16 20V13M22 20H2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Data Analytics</h3>
+        <p>Dashboards that turn traffic into decisions.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WHY CHOOSE US ===================== -->
+<section class="why" id="why">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="eyebrow">Why ScaleLift</span>
+      <h2 class="section-title">Built for businesses that move fast</h2>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14H11L10 22L21 9H13L13 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Fast Delivery</h3>
+        <p>Momentum from day one.</p>
+      </div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="80">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 21C12 21 4 16 4 10.5C4 7.46243 6.46243 5 9.5 5C10.9834 5 12.3193 5.7523 13 7C13.6807 5.7523 15.0166 5 16.5 5C19.5376 5 22 7.46243 22 10.5C22 16 14 21 14 21H12Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Creative Team</h3>
+        <p>Senior talent, no juniors learning on you.</p>
+      </div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="160">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 2L4 6V11C4 16 7.5 20 12 22C16.5 20 20 16 20 11V6L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Affordable Pricing</h3>
+        <p>Premium output, honest rates.</p>
+      </div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="240">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12 7V12L15 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Reliable Support</h3>
+        <p>We answer. Always.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== STATS ===================== -->
+<section class="stats" id="stats">
+  <div class="stats-bg"></div>
+  <div class="container">
+    <div class="section-head light" data-aos="fade-up">
+      <span class="eyebrow">Track Record</span>
+      <h2 class="section-title">Numbers that speak</h2>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card" data-aos="fade-up" data-aos-delay="0">
+        <span class="stat-number" data-target="50" data-suffix="+">0</span>
+        <span class="stat-label">Projects Delivered</span>
+      </div>
+      <div class="stat-card" data-aos="fade-up" data-aos-delay="80">
+        <span class="stat-number" data-target="20" data-suffix="+">0</span>
+        <span class="stat-label">Happy Clients</span>
+      </div>
+      <div class="stat-card" data-aos="fade-up" data-aos-delay="160">
+        <span class="stat-number" data-target="98" data-suffix="%">0</span>
+        <span class="stat-label">Client Satisfaction</span>
+      </div>
+      <div class="stat-card" data-aos="fade-up" data-aos-delay="240">
+        <span class="stat-number" data-static="24/7">0</span>
+        <span class="stat-label">Support</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="contact" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-info" data-aos="fade-right">
+      <span class="eyebrow">Let's Talk</span>
+      <h2 class="section-title">Ready to scale?</h2>
+      <p class="section-sub">Tell us about your business — we'll reply within one business day.</p>
+
+      <div class="info-list">
+        <a href="mailto:avneeshkumar0430@gmail.com" class="info-item">
+          <span class="info-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3 6L12 13L21 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/></svg>
+          </span>
+          avneeshkumar0430@gmail.com
+        </a>
+        <div class="info-item">
+          <span class="info-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 22C12 22 19 15.5 19 10A7 7 0 1 0 5 10C5 15.5 12 22 12 22Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+          </span>
+          Remote-first &mdash; serving clients worldwide
+        </div>
+        <a href="https://wa.me/919984051826" target="_blank" rel="noopener" class="info-item whatsapp">
+          <span class="info-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M20 12C20 16.4183 16.4183 20 12 20C10.6866 20 9.44888 19.6774 8.36049 19.1005L4 20L5.10429 15.8072C4.44655 14.6537 4 13.3808 4 12C4 7.58172 7.58172 4 12 4C16.4183 4 20 7.58172 20 12Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </span>
+          Chat with us on WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <form class="contact-form" id="contactForm" data-aos="fade-left">
+      <div class="form-row">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required />
+      </div>
+      <div class="form-row">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@company.com" required />
+      </div>
+      <div class="form-row">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Tell us about your project" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary btn-full ripple">
+        Send Message
+      </button>
+      <p class="form-note" id="formNote"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#top" class="logo">Scale<span>Lift</span></a>
+      <p>Helping businesses scale with digital excellence.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="#top">Home</a>
+      <a href="#services">Services</a>
+      <a href="#stats">Stats</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <div class="social-icons">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M7 10V17M7 7V7.01M11 17V10M11 10C11 10 11 10 11 10C11.6 9 12.5 9 13.2 9C15 9 16 10 16 12.5V17M11 10V17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+        <a href="#" aria-label="X"><svg viewBox="0 0 24 24" fill="none"><path d="M4 4L20 20M20 4L4 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>&copy; <span id="year"></span> ScaleLift. All rights reserved.</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none"><path d="M12 19V5M12 5L5 12M12 5L19 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
