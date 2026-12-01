@@ -24,11 +24,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ===================== NAV SCROLL STATE ===================== */
   const navWrap = document.getElementById('navWrap');
+  const backToTop = document.getElementById('backToTop');
   const onScroll = () => {
-    if (window.scrollY > 24) navWrap.classList.add('scrolled');
-    else navWrap.classList.remove('scrolled');
+    if (navWrap) {
+      if (window.scrollY > 24) navWrap.classList.add('scrolled');
+      else navWrap.classList.remove('scrolled');
+    }
 
-    backToTop.classList.toggle('visible', window.scrollY > 500);
+    if (backToTop) {
+      backToTop.classList.toggle('visible', window.scrollY > 500);
+    }
   };
   document.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
@@ -130,28 +135,80 @@ document.addEventListener('DOMContentLoaded', () => {
   counters.forEach(el => counterObserver.observe(el));
 
   /* ===================== BACK TO TOP ===================== */
-  const backToTop = document.getElementById('backToTop');
-  backToTop.addEventListener('click', () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  });
+  if (backToTop) {
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
 
   /* ===================== CONTACT FORM ===================== */
+  const RECIPIENT_EMAIL = 'thescalelift@gmail.com';
+  const FORMSPREE_ENDPOINT = 'https://formspree.io/f/meagyjbq';
   const form = document.getElementById('contactForm');
   const formNote = document.getElementById('formNote');
   if (form) {
-    form.addEventListener('submit', (e) => {
+    form.addEventListener('submit', async (e) => {
       e.preventDefault();
       const submitBtn = form.querySelector('button[type="submit"]');
       const originalText = submitBtn.textContent;
+      const name = form.elements.name.value.trim();
+      const email = form.elements.email.value.trim();
+      const message = form.elements.message.value.trim();
+
+      formNote.textContent = '';
+      formNote.classList.remove('is-error');
       submitBtn.textContent = 'Sending...';
       submitBtn.disabled = true;
 
-      setTimeout(() => {
+      const buildMailtoUrl = () => {
+        const subject = encodeURIComponent(`New message from ${name} via ScaleLift`);
+        const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+        return `mailto:${RECIPIENT_EMAIL}?subject=${subject}&body=${body}`;
+      };
+
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), 12000);
+
+      try {
+        const response = await fetch(FORMSPREE_ENDPOINT, {
+          method: 'POST',
+          signal: controller.signal,
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify({
+            name,
+            email,
+            message,
+            _subject: `New inquiry from ${name} (ScaleLift)`
+          })
+        });
+
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok) {
+          const errorMsg = Array.isArray(data.errors)
+            ? data.errors.map(err => err.message).join(', ')
+            : (data.error || 'Failed to send message.');
+          throw new Error(errorMsg);
+        }
+
         formNote.textContent = "Thanks — we've received your message and will reply within one business day.";
+        form.reset();
+      } catch (err) {
+        formNote.classList.add('is-error');
+        formNote.textContent = 'Could not send directly right now. ';
+        const fallbackLink = document.createElement('a');
+        fallbackLink.href = buildMailtoUrl();
+        fallbackLink.textContent = 'Send via your email app instead';
+        fallbackLink.style.textDecoration = 'underline';
+        fallbackLink.style.color = 'inherit';
+        formNote.appendChild(fallbackLink);
+      } finally {
+        clearTimeout(timeoutId);
         submitBtn.textContent = originalText;
         submitBtn.disabled = false;
-        form.reset();
-      }, 900);
+      }
     });
   }
 
