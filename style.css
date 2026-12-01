@@ -701,6 +701,7 @@ section{ position: relative; padding: 120px 0; }
   outline: none;
 }
 .form-note{ margin-top: 14px; font-size: 0.85rem; color: #34D399; min-height: 1.2em; }
+.form-note.is-error{ color: #F87171; }
 
 /* =========================================================
    FOOTER
